@@ -1,0 +1,4 @@
+983101,Kamy,kamyab,0.0
+440188,ali,ali,200.0
+214286,mehdi,mehdi,400.0
+370984,abdol,abdol,200
